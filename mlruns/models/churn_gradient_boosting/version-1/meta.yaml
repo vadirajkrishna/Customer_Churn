@@ -1,0 +1,13 @@
+aliases: []
+creation_timestamp: 1755456689610
+current_stage: None
+description: null
+last_updated_timestamp: 1755456689610
+name: churn_gradient_boosting
+run_id: 8f634f509b884884a9d9201fbc1ca7db
+run_link: null
+source: file:///Users/vadi/D/21.Projects/Portfolio Projects/Churn_Prediction_end_to_end/mlruns/670090507450821285/8f634f509b884884a9d9201fbc1ca7db/artifacts/model
+status: READY
+status_message: null
+user_id: null
+version: 1

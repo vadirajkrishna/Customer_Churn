@@ -1,0 +1,13 @@
+aliases: []
+creation_timestamp: 1755456675075
+current_stage: None
+description: null
+last_updated_timestamp: 1755456675075
+name: churn_random_forest
+run_id: 5b6e8d1815cd492b8a0a32f45eb1b078
+run_link: null
+source: file:///Users/vadi/D/21.Projects/Portfolio Projects/Churn_Prediction_end_to_end/mlruns/670090507450821285/5b6e8d1815cd492b8a0a32f45eb1b078/artifacts/model
+status: READY
+status_message: null
+user_id: null
+version: 1

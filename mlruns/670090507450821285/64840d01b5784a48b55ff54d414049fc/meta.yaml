@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/vadi/D/21.Projects/Portfolio Projects/Churn_Prediction_end_to_end/mlruns/670090507450821285/64840d01b5784a48b55ff54d414049fc/artifacts
+end_time: 1755455575117
+entry_point_name: ''
+experiment_id: '670090507450821285'
+lifecycle_stage: active
+run_id: 64840d01b5784a48b55ff54d414049fc
+run_name: logistic_regression_training
+run_uuid: 64840d01b5784a48b55ff54d414049fc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755455575111
+status: 4
+tags: []
+user_id: vadi

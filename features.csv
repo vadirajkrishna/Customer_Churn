@@ -1,0 +1,3 @@
+,age,gender,tenure,usage_frequency,support_calls,payment_delay,subscription_type,contract_length,total_spend,last_interaction
+0,35,1,24,15,40,50,premium,1 year,1250.5,620
+1,50,0,36,30,40,0,Premium,2 Year,1800.0,620

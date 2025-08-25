@@ -1,0 +1,13 @@
+aliases: []
+creation_timestamp: 1755456690720
+current_stage: None
+description: null
+last_updated_timestamp: 1755456690720
+name: churn_logistic_regression
+run_id: 767e0939ea554652b673cea556ca33c4
+run_link: null
+source: file:///Users/vadi/D/21.Projects/Portfolio Projects/Churn_Prediction_end_to_end/mlruns/670090507450821285/767e0939ea554652b673cea556ca33c4/artifacts/model
+status: READY
+status_message: null
+user_id: null
+version: 1

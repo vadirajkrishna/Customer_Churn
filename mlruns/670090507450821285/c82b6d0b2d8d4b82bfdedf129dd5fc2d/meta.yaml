@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/vadi/D/21.Projects/Portfolio Projects/Churn_Prediction_end_to_end/mlruns/670090507450821285/c82b6d0b2d8d4b82bfdedf129dd5fc2d/artifacts
+end_time: 1755455575110
+entry_point_name: ''
+experiment_id: '670090507450821285'
+lifecycle_stage: active
+run_id: c82b6d0b2d8d4b82bfdedf129dd5fc2d
+run_name: gradient_boosting_training
+run_uuid: c82b6d0b2d8d4b82bfdedf129dd5fc2d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755455575105
+status: 4
+tags: []
+user_id: vadi

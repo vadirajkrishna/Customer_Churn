@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/vadi/D/21.Projects/Portfolio Projects/Churn_Prediction_end_to_end/mlruns/670090507450821285/5b6e8d1815cd492b8a0a32f45eb1b078/artifacts
+end_time: 1755456675085
+entry_point_name: ''
+experiment_id: '670090507450821285'
+lifecycle_stage: active
+run_id: 5b6e8d1815cd492b8a0a32f45eb1b078
+run_name: random_forest_training
+run_uuid: 5b6e8d1815cd492b8a0a32f45eb1b078
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755456670865
+status: 3
+tags: []
+user_id: vadi

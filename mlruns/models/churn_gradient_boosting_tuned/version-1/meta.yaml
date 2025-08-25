@@ -1,0 +1,13 @@
+aliases: []
+creation_timestamp: 1755456875102
+current_stage: None
+description: null
+last_updated_timestamp: 1755456875102
+name: churn_gradient_boosting_tuned
+run_id: 92d98f064efa499d96cc143f37659b8a
+run_link: null
+source: file:///Users/vadi/D/21.Projects/Portfolio Projects/Churn_Prediction_end_to_end/mlruns/670090507450821285/92d98f064efa499d96cc143f37659b8a/artifacts/tuned_model
+status: READY
+status_message: null
+user_id: null
+version: 1
