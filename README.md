@@ -1,6 +1,72 @@
 # Customer Churn Prediction ML Application
 
-A complete machine learning application for predicting customer churn with MLflow tracking and Flask API for inference, ready for Azure deployment.
+# Project: Customer Churn Prediction for a Telecom Subscription Company  
+
+This project focuses on solving a critical business challenge for a telecom subscription company—**customer churn**. Using a dataset with customer demographics (age, gender, tenure), behavioral patterns (usage frequency, support calls), and financial attributes (payment delays, subscription type, spend), the model predicts churn risk and highlights revenue at stake.  
+
+## Exploratory Data Analysis (EDA) Insights  
+
+Exploratory analysis uncovered several critical insights across customer behavior, financial risk, and engagement patterns:  
+
+- **Early Churn Risk**  
+  - A significant portion of new customers leave within the first few months.  
+  - Indicates gaps in onboarding, customer experience, and early engagement.  
+
+- **Payment Delays as a Key Driver of Churn**  
+  - Customers with frequent or prolonged payment delays are highly likely to churn.  
+  - Suggests the need for proactive billing support, payment reminders, and flexible plans.  
+
+- **Support Calls as an Indicator of Dissatisfaction**  
+  - High support call frequency strongly correlates with increased churn risk.  
+  - Highlights the importance of resolving issues efficiently and addressing root causes.  
+
+- **Usage Patterns and Retention**  
+  - Customers with higher engagement and frequent usage tend to stay longer.  
+  - Low-usage segments represent an at-risk group requiring targeted retention efforts.  
+
+- **Revenue at Risk and Financial Impact**  
+  - A sizable share of revenue is concentrated among customers with high churn probability.  
+  - Emphasizes the business urgency of timely interventions.  
+
+- **Customer Segmentation and Cohorts**  
+  - Tenure-based cohort analysis revealed behavioral differences between new, mid-term, and long-term customers.  
+  - Each group requires tailored strategies to maximize retention.  
+
+## Business-Focused Recommendations  
+
+Based on these insights, targeted interventions were proposed:  
+
+1. **Payment Interventions**  
+   - Proactive billing support for customers with delayed payments.  
+   - Introduce flexible payment plans and automated reminders.  
+
+2. **Support Optimization**  
+   - Assign dedicated customer success managers for customers with repeated support requests.  
+   - Conduct root cause analysis to improve product/service quality.  
+
+3. **Engagement Programs**  
+   - Launch feature education and customer engagement campaigns for low-usage customers.  
+   - Provide incentives and loyalty benefits to encourage sustained usage.  
+
+4. **Onboarding Enhancements**  
+   - Implement structured onboarding programs and early success check-ins.  
+   - Reduce the likelihood of early churn by ensuring smooth product adoption.  
+
+5. **VIP/Loyalty Programs**  
+   - For high-value or premium customers, introduce loyalty rewards, account managers, and priority support.  
+
+## Technical Solution  
+
+The solution integrates machine learning and cloud deployment practices into an end-to-end application:  
+
+- **Model Development**: Machine learning model for churn prediction built in Python.  
+- **Experiment Tracking**: MLflow used to track training, experiments, and model versions.  
+- **API Deployment**: Flask API developed for real-time inference.  
+- **Containerization**: Model and API containerized using Docker for portability.  
+- **Azure Deployment**: Containers registered in Azure Container Registry and deployed via Azure Container Instances.  
+- **Scalability**: Ready for live training, monitoring, and inference in production environments.  
+
+This project demonstrates how **data science, engineering, and business strategy** can work together to reduce churn, safeguard revenue, and improve customer retention in subscription-based businesses.  
 
 ## 🚀 Features
 
